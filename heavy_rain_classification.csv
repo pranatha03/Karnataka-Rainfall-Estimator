@@ -1,0 +1,6 @@
+Model,Cut-off (mm / prob.),Precision,Recall,F1,ROC-AUC,Avg precision
+MLR-forecast | LASSO,12.518,0.535,0.505,0.52,0.835,0.5
+RF | forecast,12.622,0.524,0.502,0.513,0.835,0.505
+GB | forecast,12.586,0.532,0.486,0.508,0.83,0.5
+KNN | forecast,12.196,0.516,0.459,0.486,0.811,0.46
+"Direct classifier (GB), probability cut-off",0.693,0.533,0.543,0.538,0.845,0.521
