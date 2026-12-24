@@ -1,0 +1,9 @@
+Model,RMSE,vs MLR-forecast OLS,CI low,CI high,Significantly better than MLR?,vs best (RF | forecast),Tied with best?,CI low ,CI high 
+RF | forecast,1.1942,-0.0109,-0.0179,-0.0036,yes,0.0,yes,0.0,0.0
+GB | forecast,1.1972,-0.008,-0.0155,-0.0001,yes,0.0029,yes,-0.0007,0.0065
+MLR-forecast | LASSO,1.2053,-0.0,-0.0,-0.0,same model,0.0109,no,0.0036,0.0179
+MLR-forecast | ElasticNet,1.2053,-0.0,-0.0,0.0,same model,0.0109,no,0.0036,0.0179
+MLR-forecast | OLS,1.2053,0.0,0.0,0.0,same model,0.0109,no,0.0036,0.0179
+MLR-forecast | Ridge,1.2055,0.0002,0.0001,0.0003,same model,0.0111,no,0.0038,0.0182
+KNN | forecast,1.2249,0.0196,0.0085,0.0302,worse,0.0306,no,0.0212,0.0395
+SLR-forecast,1.2293,0.0241,0.0138,0.0347,worse,0.0351,no,0.023,0.0467

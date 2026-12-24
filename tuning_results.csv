@@ -1,0 +1,7 @@
+Model,Search iters,Best CV RMSE (log),Best params
+RF | forecast,12,1.1948116464430218,"{'n_estimators': 300, 'min_samples_leaf': 20, 'max_features': 0.6, 'max_depth': None}"
+GB | forecast,20,1.1934208257385897,"{'l2_regularization': np.float64(0.0304), 'learning_rate': np.float64(0.0742), 'max_depth': None, 'max_iter': 300, 'max_leaf_nodes': 15, 'min_samples_leaf': 100}"
+KNN | forecast,10,1.201422756178483,"{'weights': 'distance', 'p': 2, 'n_neighbors': 40}"
+RF | explanatory,12,1.0984657027579765,"{'n_estimators': 300, 'min_samples_leaf': 20, 'max_features': 0.6, 'max_depth': None}"
+GB | explanatory,20,1.0927810585122262,"{'l2_regularization': np.float64(0.1203), 'learning_rate': np.float64(0.0514), 'max_depth': None, 'max_iter': 300, 'max_leaf_nodes': 15, 'min_samples_leaf': 50}"
+KNN | explanatory,10,1.1380828363507534,"{'weights': 'distance', 'p': 2, 'n_neighbors': 40}"
