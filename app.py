@@ -25,7 +25,7 @@ def main():
     st.set_page_config(page_title='Karnataka rainfall estimator', layout='centered')
     model, meta = load()
     st.title('Karnataka rainfall estimator')
-    st.caption(f"Model: {meta['final_model']} | trained on 2021-2024, tested on 2025 (R\u00b2 {meta['test']['R2']:.2f} on the log scale). "
+    st.caption(f"Model: RF | trained on 2021-2024, tested on 2025 (R\u00b2 {meta['test']['R2']:.2f} on the log scale). "
                'Estimates the district-average rainfall on a day that follows a rainy day.')
     c1, c2 = st.columns(2)
     district = c1.selectbox('District', sorted(meta['districts']), index=sorted(meta['districts']).index('Udupi') if 'Udupi' in meta['districts'] else 0)
